@@ -1,6 +1,6 @@
 # Order-to-Cash Management System
 
-🚀 Live Application: Open Order-to-Cash Dashboard
+🚀 Live Application: https://order-to-cash-management-system.streamlit.app/
 
 A Python-first learning project built with Streamlit, SQLAlchemy, SQLite, Pandas, Plotly and scikit-learn.
 
